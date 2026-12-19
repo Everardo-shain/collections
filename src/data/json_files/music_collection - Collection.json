@@ -2219,7 +2219,7 @@
     "Signed By": "-",
     "Numbered": "-",
     "Discogs": "https://www.discogs.com/release/32246634-Odesza-In-Return-10-Year-Anniversary-Edition",
-    "Notes": "-"
+    "Notes": "Includes obi strip"
   },
   {
     "ID": "005-ODES-54557-005-000",
@@ -3826,5 +3826,49 @@
     "Numbered": "-",
     "Discogs": "https://www.discogs.com/release/6986924-MGMT-Oracular-Spectacular",
     "Notes": "-"
+  },
+  {
+    "ID": "005-NINA-54123-005-000",
+    "Display Name": "Ninajirachi — I Love My Computer [Reissue Cobalt Blue Glitter Vinyl]",
+    "Display Style (Auxiliar)": "Reissue Cobalt Blue Glitter",
+    "Category": "Media",
+    "Product": "Music Release",
+    "Format": "Vinyl",
+    "Variant": "000",
+    "Artist": "Ninajirachi",
+    "Title": "I Love My Computer",
+    "Label": "NLV Records",
+    "Genre": "Electronic | Pop",
+    "Release Date": "2025-08-08",
+    "Style": "Glitter",
+    "Color": "Blue",
+    "Configuration": "1xLP",
+    "Packaging": "Gatefold Jacket",
+    "Signed By": "-",
+    "Numbered": "-",
+    "Discogs": "https://www.discogs.com/release/38943556-Ninajirachi-I-Love-My-Computer",
+    "Notes": "Includes insert"
+  },
+  {
+    "ID": "005-MADE-53801-005-000",
+    "Display Name": "Madeon — Victory [Opaque Red Vinyl]",
+    "Display Style (Auxiliar)": "Opaque Red",
+    "Category": "Media",
+    "Product": "Music Release",
+    "Format": "Vinyl",
+    "Variant": "000",
+    "Artist": "Madeon",
+    "Title": "Victory",
+    "Label": "Mom + Pop",
+    "Genre": "Electronic | Pop",
+    "Release Date": "2026-06-26",
+    "Style": "Opaque",
+    "Color": "Red",
+    "Configuration": "1xLP",
+    "Packaging": "Gatefold Jacket",
+    "Signed By": "-",
+    "Numbered": "-",
+    "Discogs": "https://www.discogs.com/release/37788273-Madeon-Victory",
+    "Notes": "Includes metallic obi strip and 20 pages magazine-size photo booklet"
   }
 ]
